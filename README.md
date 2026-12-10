@@ -32,4 +32,4 @@ Validation Data: last 30 weeks of 2023
 Test Data: 2024
 
 **Data availability and confidentiality**<br>
-This project was developed in an industrial context using proprietary operational data provided by Hapag-Lloyd AG. Due to confidentiality requirements, the original datasets, data-derived visualizations and experimental results can not be shared publically.
+This project was developed in an industrial context using proprietary operational data provided by Hapag-Lloyd AG. Due to confidentiality requirements, the original datasets, data-derived visualizations and experimental results can not be shared publicly.
