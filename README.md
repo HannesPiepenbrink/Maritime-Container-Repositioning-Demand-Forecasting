@@ -1,5 +1,5 @@
 # Maritime-Container-Repositioning-Demand-Forecasting
-Improvement of an operational demand forecasting system through statistical forecasting, machine learning and ensemble methods.
+Improvement of an operational demand forecasting system through statistical forecasting, machine learning and ensemble methods. In collaboration with Hapag-Lloyd AG.
 
 ## Project Description
 
